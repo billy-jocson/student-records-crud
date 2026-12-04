@@ -92,4 +92,4 @@ student-records-crud/
 
 ## Team motto
 
-Team motto: TBD
+Team motto: Go with code flow.
