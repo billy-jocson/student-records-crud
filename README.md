@@ -92,4 +92,7 @@ student-records-crud/
 
 ## Team motto
 
+
 Team motto: Eat. Sleep. Code. Repeat.
+Team motto: Ship clean code, break zero builds.
+
