@@ -92,5 +92,4 @@ student-records-crud/
 
 ## Team motto
 
-Team motto: Go with code flow.
-Team motto: Every commit counts, every review matters.
+Team motto: Ship clean code, break zero builds.
