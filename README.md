@@ -92,4 +92,4 @@ student-records-crud/
 
 ## Team motto
 
-Team motto: Every commit counts, every review matters.
+Team motto: Eat. Sleep. Code. Repeat.
