@@ -1,4 +1,5 @@
 <?php
+
 require_once '../config/db.php';
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
@@ -37,3 +38,4 @@ try {
 } catch (PDOException $e) {
     respond(['success' => false, 'message' => 'Failed to create student record'], 500);
 }
+
